@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaP - Sua Loja Online</title>
+  <!-- Tailwind CSS CDN para estilização rápida -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome para Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+  <!-- TOPBAR / AVISO -->
+  <div class="bg-pink-500 text-white text-xs text-center py-2 px-4 font-medium">
+    ✨ Frete Grátis para compras acima de R$ 159,00 | Cupom: <span class="underline font-bold">PRIMEIRACOMPRA</span>
+  </div>
+
+  <!-- CABEÇALHO (HEADER) -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold text-pink-600 tracking-tight flex items-center gap-2">
+        <i class="fa-solid fa-pen-nib"></i> PaP<span class="text-purple-600">Pop</span>
+      </a>
+
+      <!-- Busca -->
+      <div class="flex-1 max-w-lg relative hidden md:block">
+        <input type="text" placeholder="Busque por canetas, cadernos, planners..." class="w-full bg-slate-100 border border-slate-200 rounded-full py-2 pl-4 pr-10 text-sm focus:outline-none focus:border-pink-400">
+        <button class="absolute right-3 top-2.5 text-slate-400 hover:text-pink-500">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <!-- Ações do Usuário -->
+      <div class="flex items-center gap-5 text-slate-600">
+        <a href="#" class="hover:text-pink-500 flex flex-col items-center text-xs">
+          <i class="fa-regular fa-user text-lg"></i>
+          <span class="hidden sm:inline">Conta</span>
+        </a>
+        <a href="#" class="hover:text-pink-500 flex flex-col items-center text-xs relative">
+          <i class="fa-regular fa-heart text-lg"></i>
+          <span class="hidden sm:inline">Favoritos</span>
+        </a>
+        <a href="#" class="hover:text-pink-500 flex flex-col items-center text-xs relative">
+          <i class="fa-solid fa-bag-shopping text-lg text-pink-600"></i>
+          <span class="absolute -top-1 -right-2 bg-pink-500 text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center font-bold">0</span>
+          <span class="hidden sm:inline font-bold text-pink-600">Carrinho</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navegação (Categorias) -->
+    <nav class="border-t border-slate-100 bg-white overflow-x-auto">
+      <div class="max-w-7xl mx-auto px-4 flex space-x-8 text-sm font-medium py-3 whitespace-nowrap text-slate-600">
+        <a href="#" class="text-pink-600 border-b-2 border-pink-500 pb-1">Volta às Aulas</a>
+        <a href="#" class="hover:text-pink-600">Cadernos & Planners</a>
+        <a href="#" class="hover:text-pink-600">Escrita & Canetas</a>
+        <a href="#" class="hover:text-pink-600">Organizadores</a>
+        <a href="#" class="hover:text-pink-600">Fofuras & Papelaria</a>
+        <a href="#" class="text-purple-600 font-bold hover:text-purple-700">Monte seu Kit 🔥</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER PRINCIPAL -->
+  <section class="max-w-7xl mx-auto px-4 py-6">
+    <div class="bg-gradient-to-r from-pink-200 via-purple-100 to-indigo-100 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between shadow-inner">
+      <div class="max-w-md space-y-4 text-center md:text-left">
+        <span class="bg-white text-pink-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Nova Coleção 2026</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-slate-800 leading-tight">Organize seus dias com estilo.</h1>
+        <p class="text-slate-600 text-sm md:text-base">Planners, cadernos inteligentes e a papelaria mais fofa da internet entregue na sua casa.</p>
+        <a href="#" class="inline-block bg-pink-600 hover:bg-pink-700 text-white font-bold px-6 py-3 rounded-xl shadow-lg hover:shadow-pink-200 transition-all">Garantir Meu Planner</a>
+      </div>
+      <div class="mt-6 md:mt-0">
+        <img src="https://images.unsplash.com/photo-1584824486509-112e4181ff6b?auto=format&fit=crop&w=500&q=80" alt="Materiais de Papelaria" class="rounded-2xl shadow-lg w-full max-w-sm">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS EM DESTAQUE -->
+  <section class="max-w-7xl mx-auto px-4 py-8">
+    <h2 class="text-xl font-bold text-slate-800 mb-6 text-center md:text-left">Navegue por Categoria</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 text-center">
+      <a href="#" class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 hover:border-pink-300 hover:shadow-md transition">
+        <div class="w-16 h-16 bg-pink-100 text-pink-500 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl"><i class="fa-solid fa-pen"></i></div>
+        <span class="text-sm font-semibold text-slate-700">Canetas Gel</span>
+      </a>
+      <a href="#" class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 hover:border-pink-300 hover:shadow-md transition">
+        <div class="w-16 h-16 bg-purple-100 text-purple-500 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl"><i class="fa-solid fa-book-open"></i></div>
+        <span class="text-sm font-semibold text-slate-700">Planners</span>
+      </a>
+      <a href="#" class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 hover:border-pink-300 hover:shadow-md transition">
+        <div class="w-16 h-16 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl"><i class="fa-solid fa-note-sticky"></i></div>
+        <span class="text-sm font-semibold text-slate-700">Post-its</span>
+      </a>
+      <a href="#" class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 hover:border-pink-300 hover:shadow-md transition">
+        <div class="w-16 h-16 bg-blue-100 text-blue-500 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl"><i class="fa-solid fa-tape"></i></div>
+        <span class="text-sm font-semibold text-slate-700">Washi Tapes</span>
+      </a>
+      <a href="#" class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 hover:border-pink-300 hover:shadow-md transition">
+        <div class="w-16 h-16 bg-green-100 text-green-500 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl"><i class="fa-solid fa-box-open"></i></div>
+        <span class="text-sm font-semibold text-slate-700">Kits Prontos</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- GRELHA DE PRODUTOS -->
+  <section class="max-w-7xl mx-auto px-4 py-8">
+    <div class="flex justify-between items-end mb-6">
+      <div>
+        <h2 class="text-xl font-bold text-slate-800">Mais Vendidos</h2>
+        <p class="text-slate-500 text-sm">Os queridinhos da nossa comunidade</p>
+      </div>
+      <a href="#" class="text-pink-600 font-semibold text-sm hover:underline">Ver todos &rarr;</a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- Card Produto 1 -->
+      <div class="bg-white border border-slate-100 rounded-2xl p-4 shadow-sm hover:shadow-md transition relative flex flex-col justify-between">
+        <span class="absolute top-6 left-6 bg-pink-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">POPULAR</span>
+        <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=300&q=80" alt="Kit Canetas Pastel" class="w-full h-48 object-cover rounded-xl mb-4">
+        <div>
+          <div class="text-xs text-slate-400 mb-1">CIS</div>
+          <h3 class="font-semibold text-slate-800 text-sm mb-2">Kit Canetas Gel 0.5mm Tons Pastéis - 6 Cores</h3>
+          <div class="flex items-center text-yellow-400 text-xs mb-2">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <span class="text-slate-400 ml-1">(48)</span>
+          </div>
+          <div class="text-lg font-bold text-pink-600 mb-3">R$ 29,90</div>
+        </div>
+        <button class="w-full bg-slate-900 hover:bg-pink-600 text-white text-sm font-medium py-2 rounded-xl transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-cart-plus"></i> Adicionar
+        </button>
+      </div>
+
+      <!-- Card Produto 2 -->
+      <div class="bg-white border border-slate-100 rounded-2xl p-4 shadow-sm hover:shadow-md transition relative flex flex-col justify-between">
+        <span class="absolute top-6 left-6 bg-purple-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">LANÇAMENTO</span>
+        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=300&q=80" alt="Caderno Planner" class="w-full h-48 object-cover rounded-xl mb-4">
+        <div>
+          <div class="text-xs text-slate-400 mb-1">Papelaria Pop</div>
+          <h3 class="font-semibold text-slate-800 text-sm mb-2">Planner Anual Não Datado Capa Dura - Floral</h3>
+          <div class="flex items-center text-yellow-400 text-xs mb-2">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            <span class="text-slate-400 ml-1">(12)</span>
+          </div>
+          <div class="text-lg font-bold text-pink-600 mb-3">R$ 89,90</div>
+        </div>
+        <button class="w-full bg-slate-900 hover:bg-pink-600 text-white text-sm font-medium py-2 rounded-xl transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-cart-plus"></i> Adicionar
+        </button>
+      </div>
+
+      <!-- Card Produto 3 -->
+      <div class="bg-white border border-slate-100 rounded-2xl p-4 shadow-sm hover:shadow-md transition relative flex flex-col justify-between">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=300&q=80" alt="Bloco Adesivo" class="w-full h-48 object-cover rounded-xl mb-4">
+        <div>
+          <div class="text-xs text-slate-400 mb-1">Post-it</div>
+          <h3 class="font-semibold text-slate-800 text-sm mb-2">Bloco de Notas Adesivas Transparentes - 50 Fls</h3>
+          <div class="flex items-center text-yellow-400 text-xs mb-2">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <span class="text-slate-400 ml-1">(31)</span>
+          </div>
+          <div class="text-lg font-bold text-pink-600 mb-3">R$ 14,90</div>
+        </div>
+        <button class="w-full bg-slate-900 hover:bg-pink-600 text-white text-sm font-medium py-2 rounded-xl transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-cart-plus"></i> Adicionar
+        </button>
+      </div>
+
+      <!-- Card Produto 4 -->
+      <div class="bg-white border border-slate-100 rounded-2xl p-4 shadow-sm hover:shadow-md transition relative flex flex-col justify-between">
+        <span class="absolute top-6 left-6 bg-red-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">-15% OFF</span>
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=300&q=80" alt="Marcadores de Texto" class="w-full h-48 object-cover rounded-xl mb-4">
+        <div>
+          <div class="text-xs text-slate-400 mb-1">Stabilo</div>
+          <h3 class="font-semibold text-slate-800 text-sm mb-2">Kit Marca-Texto Boss Pastel - 4 Cores</h3>
+          <div class="flex items-center text-yellow-400 text-xs mb-2">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <span class="text-slate-400 ml-1">(89)</span>
+          </div>
+          <div class="text-lg font-bold text-pink-600 mb-3">R$ 42,50 <span class="text-xs text-slate-400 line-through">R$ 49,90</span></div>
+        </div>
+        <button class="w-full bg-slate-900 hover:bg-pink-600 text-white text-sm font-medium py-2 rounded-xl transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-cart-plus"></i> Adicionar
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ (FOOTER) -->
+  <footer class="bg-slate-900 text-slate-300 mt-12 pt-12 pb-6">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+      <div>
+        <h3 class="text-white text-lg font-bold mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-pen-nib text-pink-500"></i> PaP
+        </h3>
+        <p class="text-sm text-slate-400 mb-4">Sua dose diária de inspiração e organização em forma de papelaria.</p>
+        <div class="flex space-x-4 text-slate-400 text-lg">
+          <a href="#" class="hover:text-pink-400"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-pink-400"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="hover:text-pink-400"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4">Institucional</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li><a href="#" class="hover:text-white">Sobre Nós</a></li>
+          <li><a href="#" class="hover:text-white">Políticas de Troca</a></li>
+          <li><a href="#" class="hover:text-white">Envios e Prazos</a></li>
+          <li><a href="#" class="hover:text-white">Fale Conosco</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4">Atendimento</h4>
+        <p class="text-sm text-slate-400 mb-2">Seg. a Sex. das 09h às 18h</p>
+        <p class="text-sm font-bold text-pink-400 mb-4">suporte@papelariapop.com.br</p>
+        <div class="flex items-center gap-2 text-xs text-slate-400">
+          <i class="fa-solid fa-shield-halved text-green-400"></i> Compra 100% Segura
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4">Ganhe Desconto</h4>
+        <p class="text-sm text-slate-400 mb-3">Receba ofertas exclusivas no seu e-mail.</p>
+        <form class="space-y-2">
+          <input type="email" placeholder="Seu e-mail preferido" class="w-full bg-slate-800 border border-slate-700 rounded-lg py-2 px-3 text-sm text-white focus:outline-none focus:border-pink-500">
+          <button type="submit" class="w-full bg-pink-600 hover:bg-pink-500 text-white font-bold text-sm py-2 rounded-lg transition">Cadastrar</button>
+        </form>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
+      &copy; 2026 DevsInov. Todos os direitos reservados.
+    </div>
+  </footer>
+
+</body>
+</html>
